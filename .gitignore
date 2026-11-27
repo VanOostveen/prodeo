@@ -1,0 +1,13 @@
+node_modules/
+
+# Opgeslagen pagina's van MijnRvR en andere exports horen niet in de repository:
+# ze bevatten namen, registratienummers en sessiegegevens.
+*.zip
+*.xml
+*.pdf
+*_files/
+opgeslagen-paginas/
+Pagina*/
+
+.DS_Store
+Thumbs.db

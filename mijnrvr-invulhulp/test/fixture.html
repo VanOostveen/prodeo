@@ -1,0 +1,197 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Testpagina</title></head><body><form id="tabbeddata" name="tabbeddata" action="about:blank" method="post">
+<span class="errorClass" id="rechtsbijstandverlenerError"></span>
+<select id="tabbeddata:rechtsbijstandverlener" name="tabbeddata:rechtsbijstandverlener" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"><option value="A00001" selected>Testadvocaat, T. (A00001)</option><option value="A00002">Voorbeeld, V. (A00002)</option></select>
+<select id="tabbeddata:aanvraagFormuliertype" name="tabbeddata:aanvraagFormuliertype" disabled onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"><option value="">Maak een keuze</option><option value="CIV" selected>Civiel / Bestuur</option><option value="STR">Straf</option><option value="ASL">Asiel</option><option value="VVA">Vervolgaanvraag Asiel (V070 reeks)</option><option value="VRR">Vreemdelingenrecht</option><option value="VVV">Vervolgaanvraag Vreemdelingenrecht regulier (V080 reeks)</option></select>
+<div id="tab1" style="display:none">
+<span class="errorClass" id="aanvragerGeslachtError"></span>
+<span class="errorClass" id="aanvragerGeboortedatumError"></span>
+<span class="errorClass" id="aanvragerBsnError"></span>
+<span class="errorClass" id="aanvragerAchternaamError"></span>
+<span class="errorClass" id="aanvragerVoorlettersError"></span>
+<span class="errorClass" id="aanvragerVoorvoegselError"></span>
+<span class="errorClass" id="aanvragerVreemdelingennummerError"></span>
+<input id="tabbeddata:aanvragerGeslacht:0" name="tabbeddata:aanvragerGeslacht" type="radio" value="MAN" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aanvragerGeslacht:0"> Man</label>
+<input id="tabbeddata:aanvragerGeslacht:1" name="tabbeddata:aanvragerGeslacht" type="radio" value="VROUW" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aanvragerGeslacht:1"> Vrouw</label>
+<input id="tabbeddata:aanvragerGeboortedatum" name="tabbeddata:aanvragerGeboortedatum" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:aanvragerBsn" name="tabbeddata:aanvragerBsn" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:aanvragerAchternaam" name="tabbeddata:aanvragerAchternaam" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:aanvragerVoorletters" name="tabbeddata:aanvragerVoorletters" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:aanvragerVoorvoegsel" name="tabbeddata:aanvragerVoorvoegsel" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:aanvragerVreemdelingennummer" name="tabbeddata:aanvragerVreemdelingennummer" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+</div>
+<div id="tab2" style="display:none">
+<span class="errorClass" id="alleenstaandError"></span>
+<span class="errorClass" id="kinderenJongerDan18JaarError"></span>
+<span class="errorClass" id="aanvragermetEenPartnerError"></span>
+<input id="tabbeddata:alleenstaand:0" name="tabbeddata:alleenstaand" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:alleenstaand:0"> Nee</label>
+<input id="tabbeddata:alleenstaand:1" name="tabbeddata:alleenstaand" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:alleenstaand:1"> Ja</label>
+<input id="tabbeddata:kinderenJongerDan18Jaar:0" name="tabbeddata:kinderenJongerDan18Jaar" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:kinderenJongerDan18Jaar:0"> Nee</label>
+<input id="tabbeddata:kinderenJongerDan18Jaar:1" name="tabbeddata:kinderenJongerDan18Jaar" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:kinderenJongerDan18Jaar:1"> Ja</label>
+<input id="tabbeddata:aanvragermetEenPartner:0" name="tabbeddata:aanvragermetEenPartner" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aanvragermetEenPartner:0"> Nee</label>
+<input id="tabbeddata:aanvragermetEenPartner:1" name="tabbeddata:aanvragermetEenPartner" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aanvragermetEenPartner:1"> Ja</label>
+</div>
+<div id="tab6" style="display:none">
+</div>
+<div id="tab3" style="display:none">
+<span class="errorClass" id="adresPostcodeValidationError"></span>
+<span class="errorClass" id="adresHuisnummerError"></span>
+<span class="errorClass" id="adresHuisnummerToevoegingError"></span>
+<span class="errorClass" id="adresTelefoonnummerError"></span>
+<span class="errorClass" id="adresMobieleTelefoonError"></span>
+<span class="errorClass" id="gbaAdresAfwijkendAdresError"></span>
+<select id="tabbeddata:postLand" name="tabbeddata:postLand" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"><option value="NL" selected>NL - Nederland</option><option value="AD">AD - Andorra</option><option value="AE">AE - Verenigde Arabische Emiraten</option></select>
+<input id="tabbeddata:adresPostcodeValidation" name="tabbeddata:adresPostcodeValidation" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:adresHuisnummer" name="tabbeddata:adresHuisnummer" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:adresHuisnummerToevoeging" name="tabbeddata:adresHuisnummerToevoeging" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:adresStraat" name="tabbeddata:adresStraat" type="text" disabled>
+<input id="tabbeddata:adresWoonplaats" name="tabbeddata:adresWoonplaats" type="text" disabled>
+<input id="tabbeddata:adresGemeente" name="tabbeddata:adresGemeente" type="text" disabled>
+<input id="tabbeddata:adresTelefoonnummer" name="tabbeddata:adresTelefoonnummer" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:adresMobieleTelefoon" name="tabbeddata:adresMobieleTelefoon" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:gbaAdresAfwijkendAdres:0" name="tabbeddata:gbaAdresAfwijkendAdres" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:gbaAdresAfwijkendAdres:0"> Nee</label>
+<input id="tabbeddata:gbaAdresAfwijkendAdres:1" name="tabbeddata:gbaAdresAfwijkendAdres" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:gbaAdresAfwijkendAdres:1"> Ja</label>
+</div>
+<div id="tab4">
+<span class="errorClass" id="zaakCategorieError"></span>
+<span class="errorClass" id="zaakGebiedError"></span>
+<span class="errorClass" id="zaakBelangError"></span>
+<span class="errorClass" id="zaakIngeschrevenRechtsgebiedError"></span>
+<span class="errorClass" id="zaakNaamTegenPartijError"></span>
+<span class="errorClass" id="zaakZelfstandigBeroepofBedrijfError"></span>
+<span class="errorClass" id="zaakDatumBeschikkingInputDateError"></span>
+<span class="errorClass" id="zaakNummerBeschikkingError"></span>
+<span class="errorClass" id="zaakRolError"></span>
+<span class="errorClass" id="zaakFinancieelBelangError"></span>
+<span class="errorClass" id="zaakOmschrijvingError"></span>
+<span class="errorClass" id="zaakStandVanZakenGeschilTxtError"></span>
+<span class="errorClass" id="zaakSoortRechtsbijstandError"></span>
+<span class="errorClass" id="zaakProcedureInstantieError"></span>
+<span class="errorClass" id="zaakCassatieError"></span>
+<span class="errorClass" id="zaakRechtsbelangToevoegingError"></span>
+<span class="errorClass" id="contactHelpdeskError"></span>
+<input id="tabbeddata:zaakCategorie" name="tabbeddata:zaakCategorie" type="text" disabled onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})" onblur="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<select id="tabbeddata:zaakGebied" name="tabbeddata:zaakGebied" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"><option value="" selected>Selecteer rechtsgebied</option><option value="Personen- &amp; familierecht (1)">Personen- &amp; familierecht (1)</option><option value="Personen- &amp; familierecht (2)">Personen- &amp; familierecht (2)</option><option value="Sociale voorz.">Sociale voorz.</option><option value="Sociale verz.">Sociale verz.</option><option value="Bestuursrecht">Bestuursrecht</option><option value="Bijzondere Regelingen">Bijzondere Regelingen</option><option value="Verbintenissenrecht">Verbintenissenrecht</option><option value="Huur/verhuur">Huur/verhuur</option><option value="Arbeid/ontslagrecht">Arbeid/ontslagrecht</option><option value="Ambtenarenrecht">Ambtenarenrecht</option><option value="Erfrecht">Erfrecht</option><option value="Faillissement">Faillissement</option><option value="Fiscaal recht">Fiscaal recht</option><option value="Goederenrecht">Goederenrecht</option><option value="Schuldsanering">Schuldsanering</option><option value="Restgroep privaat">Restgroep privaat</option><option value="Milieurecht">Milieurecht</option><option value="Wonen">Wonen</option></select>
+<select id="tabbeddata:zaakBelang" name="tabbeddata:zaakBelang" disabled onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"><option value="" selected>Selecteer rechtsbelang</option></select>
+<span id="tabbeddata:tegenstrijdigBelang"></span>
+<input id="tabbeddata:zaakIngeschrevenRechtsgebied:0" name="tabbeddata:zaakIngeschrevenRechtsgebied" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakIngeschrevenRechtsgebied:0"> Nee</label>
+<input id="tabbeddata:zaakIngeschrevenRechtsgebied:1" name="tabbeddata:zaakIngeschrevenRechtsgebied" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakIngeschrevenRechtsgebied:1"> Ja</label>
+<input id="tabbeddata:zaakNaamTegenPartij" name="tabbeddata:zaakNaamTegenPartij" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<span id="tabbeddata:pnlClassificatieTegenpartij"></span>
+<input id="tabbeddata:zaakZelfstandigBeroepofBedrijf:0" name="tabbeddata:zaakZelfstandigBeroepofBedrijf" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakZelfstandigBeroepofBedrijf:0"> Nee</label>
+<input id="tabbeddata:zaakZelfstandigBeroepofBedrijf:1" name="tabbeddata:zaakZelfstandigBeroepofBedrijf" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakZelfstandigBeroepofBedrijf:1"> Ja</label>
+<input id="tabbeddata:zaakDatumBeschikkingInputDate" name="tabbeddata:zaakDatumBeschikkingInputDate" type="text" onblur="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:zaakNummerBeschikking" name="tabbeddata:zaakNummerBeschikking" type="text" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:zaakRol:0" name="tabbeddata:zaakRol" type="radio" value="EISEND" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakRol:0"> Eisend</label>
+<input id="tabbeddata:zaakRol:1" name="tabbeddata:zaakRol" type="radio" value="VERWEREND" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakRol:1"> Verwerend</label>
+<input id="tabbeddata:zaakFinancieelBelang:0" name="tabbeddata:zaakFinancieelBelang" type="radio" value="NEE" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakFinancieelBelang:0"> Nee</label>
+<input id="tabbeddata:zaakFinancieelBelang:1" name="tabbeddata:zaakFinancieelBelang" type="radio" value="JA" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakFinancieelBelang:1"> Ja</label>
+<input id="tabbeddata:zaakFinancieelBelang:2" name="tabbeddata:zaakFinancieelBelang" type="radio" value="NVT" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakFinancieelBelang:2"> Nog onbekend</label>
+<span id="tabbeddata:zaakFinancieelBelangJa"></span>
+<textarea id="tabbeddata:zaakOmschrijving" name="tabbeddata:zaakOmschrijving" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"></textarea>
+<textarea id="tabbeddata:zaakStandVanZakenGeschilTxt" name="tabbeddata:zaakStandVanZakenGeschilTxt" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"></textarea>
+<input id="tabbeddata:zaakSoortRechtsbijstand:0" name="tabbeddata:zaakSoortRechtsbijstand" type="radio" value="ONBEKEND" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakSoortRechtsbijstand:0"> Nog niet bekend</label>
+<input id="tabbeddata:zaakSoortRechtsbijstand:1" name="tabbeddata:zaakSoortRechtsbijstand" type="radio" value="ADVIES" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakSoortRechtsbijstand:1"> Advieszaak</label>
+<input id="tabbeddata:zaakSoortRechtsbijstand:2" name="tabbeddata:zaakSoortRechtsbijstand" type="radio" value="PROCEDURE" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakSoortRechtsbijstand:2"> Procedure</label>
+<textarea id="tabbeddata:zaakProcedureInstantie" name="tabbeddata:zaakProcedureInstantie" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"></textarea>
+<input id="tabbeddata:zaakCassatie:0" name="tabbeddata:zaakCassatie" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakCassatie:0"> Nee</label>
+<input id="tabbeddata:zaakCassatie:1" name="tabbeddata:zaakCassatie" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakCassatie:1"> Ja</label>
+<span id="tabbeddata:zaakCassatieTrue"></span>
+<input id="tabbeddata:zaakRechtsbelangToevoeging:0" name="tabbeddata:zaakRechtsbelangToevoeging" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakRechtsbelangToevoeging:0"> Nee</label>
+<input id="tabbeddata:zaakRechtsbelangToevoeging:1" name="tabbeddata:zaakRechtsbelangToevoeging" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakRechtsbelangToevoeging:1"> Ja</label>
+<span id="tabbeddata:zaakRechtsbelangToevoegingTrue"></span>
+<input id="tabbeddata:contactHelpdesk:0" name="tabbeddata:contactHelpdesk" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:contactHelpdesk:0"> Nee</label>
+<input id="tabbeddata:contactHelpdesk:1" name="tabbeddata:contactHelpdesk" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:contactHelpdesk:1"> Ja</label>
+</div>
+<div id="tab7" style="display:none">
+<span class="errorClass" id="zaakVerwijzingError"></span>
+<span class="errorClass" id="zaakGelijktijdigError"></span>
+<span class="errorClass" id="zaakFaillietError"></span>
+<span class="errorClass" id="zaakSchuldsaneringError"></span>
+<span class="errorClass" id="zaakLoonbeslagError"></span>
+<span class="errorClass" id="zaakRegelingError"></span>
+<span class="errorClass" id="gedetineerdError"></span>
+<span class="errorClass" id="zaakAsielzoekerError"></span>
+<input id="tabbeddata:zaakVerwijzing:0" name="tabbeddata:zaakVerwijzing" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakVerwijzing:0"> Nee</label>
+<input id="tabbeddata:zaakVerwijzing:1" name="tabbeddata:zaakVerwijzing" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakVerwijzing:1"> Ja</label>
+<span id="tabbeddata:korting"></span>
+<input id="tabbeddata:zaakGelijktijdig:0" name="tabbeddata:zaakGelijktijdig" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakGelijktijdig:0"> Nee</label>
+<input id="tabbeddata:zaakGelijktijdig:1" name="tabbeddata:zaakGelijktijdig" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakGelijktijdig:1"> Ja</label>
+<input id="tabbeddata:zaakFailliet:0" name="tabbeddata:zaakFailliet" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakFailliet:0"> Nee</label>
+<input id="tabbeddata:zaakFailliet:1" name="tabbeddata:zaakFailliet" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakFailliet:1"> Ja</label>
+<input id="tabbeddata:zaakSchuldsanering:0" name="tabbeddata:zaakSchuldsanering" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakSchuldsanering:0"> Nee</label>
+<input id="tabbeddata:zaakSchuldsanering:1" name="tabbeddata:zaakSchuldsanering" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakSchuldsanering:1"> Ja</label>
+<input id="tabbeddata:zaakLoonbeslag:0" name="tabbeddata:zaakLoonbeslag" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakLoonbeslag:0"> Nee</label>
+<input id="tabbeddata:zaakLoonbeslag:1" name="tabbeddata:zaakLoonbeslag" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakLoonbeslag:1"> Ja</label>
+<input id="tabbeddata:zaakRegeling:0" name="tabbeddata:zaakRegeling" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakRegeling:0"> Nee</label>
+<input id="tabbeddata:zaakRegeling:1" name="tabbeddata:zaakRegeling" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakRegeling:1"> Ja</label>
+<input id="tabbeddata:gedetineerd:0" name="tabbeddata:gedetineerd" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:gedetineerd:0"> Nee</label>
+<input id="tabbeddata:gedetineerd:1" name="tabbeddata:gedetineerd" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:gedetineerd:1"> Ja</label>
+<input id="tabbeddata:zaakAsielzoeker:0" name="tabbeddata:zaakAsielzoeker" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakAsielzoeker:0"> Nee</label>
+<input id="tabbeddata:zaakAsielzoeker:1" name="tabbeddata:zaakAsielzoeker" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:zaakAsielzoeker:1"> Ja</label>
+</div>
+<div id="tab5" style="display:none">
+<span class="errorClass" id="bovenstaandeVerklaringError"></span>
+<span class="errorClass" id="aantalBijlagenError"></span>
+<span class="errorClass" id="toelichtingBijlageError"></span>
+<input id="tabbeddata:bovenstaandeVerklaring:0" name="tabbeddata:bovenstaandeVerklaring" type="radio" value="false" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:bovenstaandeVerklaring:0"> Nee</label>
+<input id="tabbeddata:bovenstaandeVerklaring:1" name="tabbeddata:bovenstaandeVerklaring" type="radio" value="true" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:bovenstaandeVerklaring:1"> Ja</label>
+<input id="tabbeddata:datumAanvraag" name="tabbeddata:datumAanvraag" type="text" disabled>
+<input id="tabbeddata:activeUserName" name="tabbeddata:activeUserName" type="text" disabled>
+<input id="tabbeddata:aantalBijlagen:0" name="tabbeddata:aantalBijlagen" type="radio" value="NEE" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aantalBijlagen:0"> Nee</label>
+<input id="tabbeddata:aantalBijlagen:1" name="tabbeddata:aantalBijlagen" type="radio" value="JA" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aantalBijlagen:1"> Ja</label>
+<input id="tabbeddata:aantalBijlagen:2" name="tabbeddata:aantalBijlagen" type="radio" value="NHT" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<label for="tabbeddata:aantalBijlagen:2"> Nee, ivm High Trust</label>
+<textarea id="tabbeddata:toelichtingBijlage" name="tabbeddata:toelichtingBijlage" onchange="A4J.AJAX.Submit('tabbeddata',event,{control:this})"></textarea>
+<input id="tabbeddata:j_id479" name="" type="button" value="Bijvoegen">
+<input id="tabbeddata:opslaan" name="tabbeddata:opslaan" type="submit" value="Opslaan als concept" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+<input id="tabbeddata:versturen" name="tabbeddata:versturen" type="submit" value="Versturen" onclick="A4J.AJAX.Submit('tabbeddata',event,{control:this})">
+</div>
+</form></body></html>

@@ -1,0 +1,7 @@
+{
+  "name": "mijnrvr-invulhulp-test",
+  "private": true,
+  "description": "Tests voor de MijnRvR invulhulp tegen een nagebouwde formulierpagina. Maakt geen netwerkverbindingen.",
+  "scripts": { "test": "node run-tests.js" },
+  "devDependencies": { "jsdom": "^26.0.0" }
+}
